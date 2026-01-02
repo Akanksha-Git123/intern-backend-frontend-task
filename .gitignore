@@ -1,0 +1,20 @@
+# ===== IDE FILES =====
+.metadata/
+.project
+.classpath
+.settings/
+
+# ===== BUILD =====
+target/
+node_modules/
+dist/
+
+# ===== ENV =====
+.env
+
+# ===== LOGS =====
+*.log
+
+# ===== OS FILES =====
+.DS_Store
+Thumbs.db
